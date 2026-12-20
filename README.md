@@ -100,11 +100,11 @@ If you already have your own folder layout or naming, tell the agent and it keep
 ```text
 MP3/
 ├── Rock/
-│   ├── Oasis/
-│   │   ├── (What's the Story) Morning Glory (1995)/
-│   │   │   ├── 01 - Hello.mp3
-│   │   │   └── 02 - Roll With It.mp3
-│   │   └── Oasis - Whatever.mp3                       a single, or a song from an album you have only a few songs of
+│   ├── Goo Goo Dolls/
+│   │   ├── Dizzy Up the Girl (1998)/
+│   │   │   ├── 02 - Slide.mp3
+│   │   │   └── 11 - Iris.mp3
+│   │   └── Goo Goo Dolls - Name.mp3                   a single, or a song from an album you have only a few songs of
 │   └── Various Artists/
 │       └── Britpop Anthems (1997)/
 │           └── 01 - Blur - Song 2.mp3                 on compilations the file name includes the artist
