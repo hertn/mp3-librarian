@@ -92,11 +92,15 @@ footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--text-3);
 .demo figcaption{color:var(--text-3);font-size:.9rem;margin-top:8px}
 .demo pre{margin:0;line-height:1.5;font:13.5px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--text-2)}
 .demo .bad{color:#f2a07b}.demo .ok{color:var(--accent)}.demo .dim{color:var(--text-3)}.demo .you{color:var(--text)}
-.tree{display:grid;gap:12px;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center}
-.tree .arrow{color:var(--accent);font-size:1.6rem}
+.tree{display:grid;gap:12px;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:stretch}
+.tree .arrow{align-self:center}
+.duo figure{display:flex;flex-direction:column}.duo figure>:first-child{flex:1}
+.tree .arrow{color:var(--accent);font-size:1.6rem;width:24px;text-align:center}
 @media (max-width:600px){.demo pre,.tags{font-size:12px}}
 @media (max-width:760px){.tree{grid-template-columns:minmax(0,1fr)}.tree .arrow{transform:rotate(90deg);justify-self:center}}
-.duo{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.duo{display:grid;gap:16px 48px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media (min-width:761px){.tree>pre,.duo figure>:first-child{min-height:354px}}
+@media (max-width:760px){.duo{grid-template-columns:minmax(0,1fr)}}
 .tags{width:100%;border-collapse:collapse;font:13.5px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 .tags th,.tags td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
 .tags tr:last-child td{border-bottom:0}
