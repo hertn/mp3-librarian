@@ -17,8 +17,7 @@
   <a href="https://ko-fi.com/hertn"><img src="https://img.shields.io/badge/support-%E2%9D%A4%20Ko--fi-ff5e5b?style=flat&amp;labelColor=15181e&amp;logo=kofi&amp;logoColor=white" alt="Support on Ko-fi"></a>
 </p>
 
-Also organizes
-your Apple Music playlists, including subscription songs. It is an agent skill that runs on a Mac
+Point it at years of messy downloads and it does the hard work for you: fills in missing tags, fixes genres, years and track numbers, swaps blurry covers for real album art, merges albums that show up twice, sorts everything into clean folders, and more. Your Apple Music playlists get organized too, subscription songs included. It is an agent skill that runs on a Mac
 and works through Music.app.
 
 AI agents are good at writing JXA and AppleScript for Music.app: retagging albums, rebuilding
