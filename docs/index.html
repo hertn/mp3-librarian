@@ -99,7 +99,6 @@ footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--text-3);
 @media (max-width:600px){.demo pre,.tags{font-size:12px}}
 @media (max-width:760px){.tree{grid-template-columns:minmax(0,1fr)}.tree .arrow{transform:rotate(90deg);justify-self:center}}
 .duo{display:grid;gap:16px 48px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-@media (min-width:761px){.tree>pre,.duo figure>:first-child{min-height:354px}}
 @media (max-width:760px){.duo{grid-template-columns:minmax(0,1fr)}}
 .tags{width:100%;border-collapse:collapse;font:13.5px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 .tags th,.tags td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
@@ -135,31 +134,51 @@ Downloads/
 │   ├── <span class="bad">track01.mp3</span>
 │   ├── <span class="bad">track02.mp3</span>
 │   └── <span class="bad">01 Smells Like Teen Spirit [www.mp3site].mp3</span>
+├── <span class="bad">Music (old PC)/</span>
+│   ├── <span class="bad">AlbumArtSmall.jpg</span>
+│   ├── <span class="bad">desktop.ini</span>
+│   └── <span class="bad">DaFunk.mp3</span>
+├── <span class="bad">around the world - daft punk.mp3</span>
+├── <span class="bad">lauryn hill doo wop.mp3</span>
+├── <span class="bad">03 - dont speak (no doubt).mp3</span>
 ├── <span class="bad">goo goo dolls - slide (1).mp3</span>
 ├── <span class="bad">googoo_black balloon.MP3</span>
 ├── <span class="bad">name_128kbps.mp3</span>
+├── <span class="bad">Thumbs.db</span>
+├── <span class="bad">mix for the car.m3u</span>
+├── <span class="bad">untitled (2).mp3</span>
+├── <span class="bad">Copy of Copy of track01.mp3</span>
+├── <span class="bad">New Text Document.txt</span>
 └── <span class="bad">Unknown Artist/</span>
     └── <span class="bad">Unknown Album/</span>
         └── <span class="bad">Track 7.mp3</span></pre>
           <span class="arrow" aria-hidden="true">→</span>
 <pre aria-label="After: tidy Genre, Artist, Album folders"><span class="dim">After</span>
 MP3/
+├── Electronic/
+│   └── Daft Punk/
+│       └── Homework (1997)/
+│           ├── <span class="ok">04 - Da Funk.mp3</span>
+│           └── <span class="ok">07 - Around the World.mp3</span>
+├── Hip-Hop/
+│   └── Lauryn Hill/
+│       └── <span class="ok">Lauryn Hill - Doo Wop (That Thing).mp3</span>
+├── Pop/
+│   └── No Doubt/
+│       └── <span class="ok">No Doubt - Don&#39;t Speak.mp3</span>
 └── Rock/
     ├── Blur/
     │   └── <span class="ok">Blur - Song 2.mp3</span>
-    ├── Nirvana/
-    │   └── Nevermind (1991)/
-    │       ├── <span class="ok">01 - Smells Like Teen Spirit.mp3</span>
-    │       ├── <span class="ok">02 - In Bloom.mp3</span>
-    │       └── <span class="dim">…</span>
-    └── Goo Goo Dolls/
-        ├── Dizzy Up the Girl (1998)/
-        │   ├── <span class="ok">02 - Slide.mp3</span>
-        │   ├── <span class="ok">05 - Black Balloon.mp3</span>
-        │   └── <span class="dim">…</span>
-        └── <span class="ok">Goo Goo Dolls - Name.mp3</span></pre>
+    ├── Goo Goo Dolls/
+    │   ├── Dizzy Up the Girl (1998)/
+    │   │   ├── <span class="ok">02 - Slide.mp3</span>
+    │   │   └── <span class="ok">05 - Black Balloon.mp3</span>
+    │   └── <span class="ok">Goo Goo Dolls - Name.mp3</span>
+    └── Nirvana/
+        └── Nevermind (1991)/
+            └── <span class="ok">01 - Smells Like Teen Spirit.mp3</span></pre>
         </div>
-        <figcaption>Years of downloads sorted into Genre / Artist / Album (Year). Singles sit in the artist folder.</figcaption>
+        <figcaption>Years of downloads sorted into Genre / Artist / Album (Year). Songs from albums you only have a few tracks of sit in the artist folder.</figcaption>
       </figure>
       <div class="duo">
         <figure>
@@ -170,7 +189,9 @@ MP3/
 <span class="ok">✓</span> 1,284 tracks checked
 <span class="ok">✓</span> 312 tags fixed (genres, years, track numbers)
 <span class="ok">✓</span> 97 real covers found and embedded
+<span class="ok">✓</span> Genres set: Rock, Pop, Hip-Hop, Electronic
 <span class="ok">✓</span> Files moved into folders, Music updated
+<span class="ok">✓</span> Junk files listed for you to check
 <span class="ok">✓</span> 2 albums shown twice merged
 <span class="ok">✓</span> Playlists sorted into folders
 <span class="ok">✓</span> Checked: no missing files, Music saved</pre>
