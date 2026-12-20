@@ -1,20 +1,24 @@
 <p align="center">
-  <img src="docs/icon.svg" width="88" height="88" alt="Apple Music Scripting icon: a white music note on a teal-to-blue rounded square">
+  <img src="docs/icon.svg" width="88" height="88" alt="MP3 Librarian icon: a white music note on a teal-to-blue rounded square">
 </p>
 
-<h1 align="center">Apple Music Scripting</h1>
+<h1 align="center">MP3 Librarian</h1>
 
 <p align="center">
-  An agent skill for changing a local Apple Music library by script without losing it.
+  Tidy your entire MP3 library: correct metadata, real album art, organized folders.
 </p>
 
 <p align="center">
-  <a href="https://github.com/hertn/apple-music-scripting-skill/releases/latest"><img src="https://img.shields.io/github/v/release/hertn/apple-music-scripting-skill?style=flat&amp;labelColor=15181e&amp;color=2b6cb0" alt="Latest release"></a>
+  <a href="https://github.com/hertn/mp3-librarian/releases/latest"><img src="https://img.shields.io/github/v/release/hertn/mp3-librarian?style=flat&amp;labelColor=15181e&amp;color=2b6cb0" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/platform-macOS-2b6cb0?style=flat&amp;labelColor=15181e" alt="Platform: macOS">
   <img src="https://img.shields.io/badge/agent-skill-2b6cb0?style=flat&amp;labelColor=15181e" alt="Agent skill">
-  <a href="https://github.com/hertn/apple-music-scripting-skill/blob/main/LICENSE"><img src="https://img.shields.io/github/license/hertn/apple-music-scripting-skill?style=flat&amp;labelColor=15181e&amp;color=blue" alt="License"></a>
+  <a href="https://github.com/hertn/mp3-librarian/blob/main/LICENSE"><img src="https://img.shields.io/github/license/hertn/mp3-librarian?style=flat&amp;labelColor=15181e&amp;color=blue" alt="License"></a>
   <a href="https://ko-fi.com/hertn"><img src="https://img.shields.io/badge/support-%E2%9D%A4%20Ko--fi-ff5e5b?style=flat&amp;labelColor=15181e&amp;logo=kofi&amp;logoColor=white" alt="Support on Ko-fi"></a>
 </p>
+
+Tidy your entire MP3 library: correct metadata, real album art, organized folders. Also organizes
+your Apple Music playlists, including subscription songs. It is an agent skill that runs on a Mac
+and works through Music.app.
 
 AI agents are good at writing JXA and AppleScript for Music.app: retagging albums, rebuilding
 playlists, moving thousands of MP3s into a clean folder layout. Music.app is less forgiving than it
@@ -30,7 +34,7 @@ and the snapshot that brought it all back.
 ### With the skills CLI
 
 ```bash
-npx skills add hertn/apple-music-scripting-skill
+npx skills add hertn/mp3-librarian
 ```
 
 This works for Claude Code, Codex, Cursor and the other agents the [skills CLI](https://skills.sh)
@@ -39,11 +43,11 @@ supports. Add `-g` to install it for your user instead of one project.
 ### Claude Code, by hand
 
 ```bash
-git clone https://github.com/hertn/apple-music-scripting-skill.git ~/.claude/skills/apple-music-scripting
+git clone https://github.com/hertn/mp3-librarian.git ~/.claude/skills/mp3-librarian
 ```
 
 The skill loads by itself before any bulk Music.app change, and is also available as
-`/apple-music-scripting`.
+`/mp3-librarian`.
 
 ### Other agents
 
@@ -53,7 +57,7 @@ the agent to follow it before scripting Music.app.
 ## Use it
 
 You don't need a special command. The skill switches on by itself when you ask your agent to change
-your Music library or MP3 folder. In Claude Code you can also type `/apple-music-scripting`.
+your Music library or MP3 folder. In Claude Code you can also type `/mp3-librarian`.
 
 Things you can say:
 
@@ -153,7 +157,7 @@ MP3/
 ## What's inside
 
 ```text
-apple-music-scripting-skill/
+mp3-librarian/
 ├── SKILL.md                    # The skill: safety rules, facts, restore recipe, organising workflow
 └── scripts/
     ├── snapshot.js             # Full library snapshot: tracks, tags, locations, playlists, folders
@@ -183,14 +187,15 @@ Scripts that control Music ask for macOS Automation permission the first time.
 
 ## Limits
 
-- Written for Music.app on macOS with a local library (files on disk). Apple Music streaming and
-  iCloud Music Library tracks are not covered.
+- Written for Music.app on macOS with a local library (files on disk).
+- Streamed Apple Music songs (subscription) can be put in playlists, but their metadata and covers
+  can't be fixed and they have no files to move.
 - Smart playlists can't be created or edited by script; they can only be moved into folders.
 - Always test on a copy, or with a snapshot ready.
 
 ## Support
 
-Apple Music Scripting is free and open source. If it saved your library, you can
+MP3 Librarian is free and open source. If it saved your library, you can
 [buy me a coffee on Ko-fi](https://ko-fi.com/hertn).
 
 ## License

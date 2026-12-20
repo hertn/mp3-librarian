@@ -1,6 +1,6 @@
 ---
-name: apple-music-scripting
-description: Safely change and organise a local Apple Music (Music.app, macOS) library by script (JXA or AppleScript). Use whenever the user wants to clean up, retag, rename, reorganise or de-duplicate their music library or MP3 folder, fix genres, years, album names or track numbers, find or fix album art and covers, merge albums that show twice, move music files, or build, fix or sort playlists and playlist folders. Also use when Music won't quit, Finder or iPhone sync shows old playlists, or a Music script fails with an odd error. It covers the safety rules (snapshot, Music silently stopping saving, restore), a default folder layout and file naming scheme, where to get metadata and album art, and misleading scripting errors.
+name: mp3-librarian
+description: Tidy an entire local MP3 / Apple Music (Music.app, macOS) library by script (JXA or AppleScript): correct metadata and tags, real album art, organized folders and file names, then playlists and playlist folders, including Apple Music subscription songs. Use whenever the user wants to clean up, retag, rename, reorganise or de-duplicate their music library or MP3 folder, fix genres, years, album names or track numbers, find or fix album art and covers, merge albums that show twice, move music files, or build, fix or sort playlists and playlist folders. Also use when Music won't quit, Finder or iPhone sync shows old playlists, or a Music script fails with an odd error. It covers the safety rules (snapshot, Music silently stopping saving, restore), a default folder layout and file naming scheme, where to get metadata and album art, and misleading scripting errors.
 ---
 
 # Apple Music library scripting, safely

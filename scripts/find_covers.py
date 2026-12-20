@@ -14,7 +14,7 @@ Re-running skips albums already in covers.json.
 import io, json, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 from PIL import Image
 
-UA = {"User-Agent": "apple-music-scripting-skill/1.1 (local library cover lookup)"}
+UA = {"User-Agent": "mp3-librarian/1.1 (local library cover lookup)"}
 VA = {"va", "variousartists", "various"}
 
 
