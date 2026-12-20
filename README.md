@@ -17,7 +17,7 @@
   <a href="https://ko-fi.com/hertn"><img src="https://img.shields.io/badge/support-%E2%9D%A4%20Ko--fi-ff5e5b?style=flat&amp;labelColor=15181e&amp;logo=kofi&amp;logoColor=white" alt="Support on Ko-fi"></a>
 </p>
 
-Tidy your entire MP3 library: correct metadata, real album art, organized folders. Also organizes
+Also organizes
 your Apple Music playlists, including subscription songs. It is an agent skill that runs on a Mac
 and works through Music.app.
 
