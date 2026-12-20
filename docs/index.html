@@ -87,6 +87,22 @@ footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--text-3);
 .hub a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:var(--fill);text-decoration:none;font-weight:600;font-size:.95rem;color:var(--text-2)}
 .hub a:hover{background:var(--fill-2);color:var(--text)}
 .hub a:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+.demo{display:grid;gap:16px}
+.demo figure{margin:0;min-width:0}
+.demo figcaption{color:var(--text-3);font-size:.9rem;margin-top:8px}
+.demo pre{margin:0;line-height:1.5;font:13.5px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--text-2)}
+.demo .bad{color:#f2a07b}.demo .ok{color:var(--accent)}.demo .dim{color:var(--text-3)}.demo .you{color:var(--text)}
+.tree{display:grid;gap:12px;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center}
+.tree .arrow{color:var(--accent);font-size:1.6rem}
+@media (max-width:600px){.demo pre,.tags{font-size:12px}}
+@media (max-width:760px){.tree{grid-template-columns:minmax(0,1fr)}.tree .arrow{transform:rotate(90deg);justify-self:center}}
+.duo{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.tags{width:100%;border-collapse:collapse;font:13.5px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.tags th,.tags td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+.tags tr:last-child td{border-bottom:0}
+.tags th{color:var(--text-3);font-weight:400}
+.tags td:first-child{color:var(--text-3)}
+.cover{display:inline-block;width:18px;height:18px;border-radius:4px;vertical-align:-4px;margin-right:6px;background:linear-gradient(135deg,#2b6cb0,#4fd1c5)}
 </style>
 </head>
 <body>
@@ -103,6 +119,79 @@ footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--text-3);
     </div>
     <p class="note">A free, open source agent skill (MIT) for Claude Code, Codex, Cursor and other AI agents. Runs on a Mac through Music.app.</p>
   </header>
+
+  <section class="wrap" aria-labelledby="see">
+    <h2 id="see">See it work</h2>
+    <div class="demo">
+      <figure>
+        <div class="tree">
+<pre aria-label="Before: messy downloads folder"><span class="dim">Before</span>
+Downloads/
+├── <span class="bad">New Folder (3)/</span>
+│   ├── <span class="bad">track01.mp3</span>
+│   ├── <span class="bad">track02.mp3</span>
+│   └── <span class="bad">01 Smells Like Teen Spirit [www.mp3site].mp3</span>
+├── <span class="bad">Oasis - wonderwall (1).mp3</span>
+├── <span class="bad">oasis_dont look back in anger.MP3</span>
+├── <span class="bad">whatever_oasis_128kbps.mp3</span>
+└── <span class="bad">Unknown Artist/</span>
+    └── <span class="bad">Unknown Album/</span>
+        └── <span class="bad">Track 7.mp3</span></pre>
+          <span class="arrow" aria-hidden="true">→</span>
+<pre aria-label="After: tidy Genre, Artist, Album folders"><span class="dim">After</span>
+MP3/
+└── Rock/
+    ├── Blur/
+    │   └── <span class="ok">Blur - Song 2.mp3</span>
+    ├── Nirvana/
+    │   └── Nevermind (1991)/
+    │       ├── <span class="ok">01 - Smells Like Teen Spirit.mp3</span>
+    │       ├── <span class="ok">02 - In Bloom.mp3</span>
+    │       └── <span class="dim">…</span>
+    └── Oasis/
+        ├── (What's the Story) Morning Glory (1995)/
+        │   ├── <span class="ok">03 - Wonderwall.mp3</span>
+        │   ├── <span class="ok">04 - Don't Look Back in Anger.mp3</span>
+        │   └── <span class="dim">…</span>
+        └── <span class="ok">Oasis - Whatever.mp3</span></pre>
+        </div>
+        <figcaption>Years of downloads sorted into Genre / Artist / Album (Year). Singles sit in the artist folder.</figcaption>
+      </figure>
+      <div class="duo">
+        <figure>
+<pre aria-label="Example chat with the agent"><span class="dim">you ›</span> <span class="you">tidy my music library and find missing covers</span>
+
+<span class="dim">agent ›</span>
+<span class="ok">✓</span> Snapshot saved, every change can be undone
+<span class="ok">✓</span> 1,284 tracks checked
+<span class="ok">✓</span> 312 tags fixed (genres, years, track numbers)
+<span class="ok">✓</span> 97 real covers found and embedded
+<span class="ok">✓</span> Files moved into folders, Music updated
+<span class="ok">✓</span> 2 albums shown twice merged
+<span class="ok">✓</span> Playlists sorted into folders
+<span class="ok">✓</span> Checked: no missing files, Music saved</pre>
+          <figcaption>You ask in plain words. Numbers are an example.</figcaption>
+        </figure>
+        <figure>
+          <div class="card" style="padding:12px">
+            <table class="tags">
+              <thead><tr><th scope="col"></th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
+              <tbody>
+                <tr><td>Title</td><td class="bad">Track 7</td><td class="ok">Song 2</td></tr>
+                <tr><td>Artist</td><td class="bad">Unknown Artist</td><td class="ok">Blur</td></tr>
+                <tr><td>Album</td><td class="bad">Unknown Album</td><td class="ok">Blur</td></tr>
+                <tr><td>Year</td><td class="bad">–</td><td class="ok">1997</td></tr>
+                <tr><td>Genre</td><td class="bad">Other</td><td class="ok">Rock</td></tr>
+                <tr><td>Track</td><td class="bad">7</td><td class="ok">2 of 14</td></tr>
+                <tr><td>Cover</td><td class="bad">none</td><td class="ok"><span class="cover" aria-hidden="true"></span>real cover</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <figcaption>One song before and after: real tags, real cover.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
 
   <section class="wrap" aria-labelledby="features">
     <h2 id="features">Features</h2>
