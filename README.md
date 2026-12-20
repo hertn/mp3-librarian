@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://hertn.github.io/mp3-librarian/"><img src="https://img.shields.io/badge/website-open-2ea44f?style=flat&amp;labelColor=15181e" alt="Website"></a>
   <a href="https://github.com/hertn/mp3-librarian/releases/latest"><img src="https://img.shields.io/github/v/release/hertn/mp3-librarian?style=flat&amp;labelColor=15181e&amp;color=2b6cb0" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/platform-macOS-2b6cb0?style=flat&amp;labelColor=15181e" alt="Platform: macOS">
   <img src="https://img.shields.io/badge/agent-skill-2b6cb0?style=flat&amp;labelColor=15181e" alt="Agent skill">
