@@ -1,0 +1,6 @@
+{
+  "name": "mp3-librarian",
+  "owner": { "name": "hertn" },
+  "description": "MP3 Librarian: a skill that tidies your entire MP3 library.",
+  "plugins": [{ "name": "mp3-librarian", "source": "./" }]
+}

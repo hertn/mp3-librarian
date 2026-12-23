@@ -260,9 +260,13 @@ MP3/
     <h3>With the skills CLI</h3>
     <pre><code>npx skills add hertn/mp3-librarian</code></pre>
     <p>Works for Claude Code, Codex, Cursor and the other agents the <a href="https://skills.sh" target="_blank" rel="noopener">skills CLI</a> supports. Add <code>-g</code> to install it for your user instead of one project.</p>
+    <h3>Claude Code plugin</h3>
+    <pre><code>claude plugin install mp3-librarian --marketplace hertn/mp3-librarian</code></pre>
     <h3>Claude Code, by hand</h3>
     <pre><code>git clone https://github.com/hertn/mp3-librarian.git ~/.claude/skills/mp3-librarian</code></pre>
     <p>It loads by itself before any bulk Music.app change, and is also available as <code>/mp3-librarian</code>. For other agents, point your rules file (<code>AGENTS.md</code>, <code>.cursorrules</code>, <code>GEMINI.md</code>) at <code>SKILL.md</code>. Details and all scripts are in the <a href="https://github.com/hertn/mp3-librarian#readme" target="_blank" rel="noopener">README</a>.</p>
+    <h3>Updating</h3>
+    <p>Skills CLI: <code>npx skills update mp3-librarian</code>. Claude Code plugin: turn on auto-update once in <code>/plugin</code> &gt; Marketplaces. The <a href="https://github.com/hertn/mp3-librarian#updating" target="_blank" rel="noopener">README</a> has the other ways, and the <a href="https://github.com/hertn/mp3-librarian/blob/main/CHANGELOG.md" target="_blank" rel="noopener">changelog</a> says what's new.</p>
   </section>
 
   <section class="wrap" aria-labelledby="support">

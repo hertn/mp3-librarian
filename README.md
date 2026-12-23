@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://hertn.github.io/mp3-librarian/"><img src="https://img.shields.io/badge/website-open-2ea44f?style=flat&amp;labelColor=15181e" alt="Website"></a>
-  <a href="https://github.com/hertn/mp3-librarian/releases/latest"><img src="https://img.shields.io/github/v/release/hertn/mp3-librarian?style=flat&amp;labelColor=15181e&amp;color=2b6cb0" alt="Latest release"></a>
+  <a href="https://github.com/hertn/mp3-librarian/blob/main/CHANGELOG.md"><img src="https://img.shields.io/github/v/tag/hertn/mp3-librarian?sort=semver&amp;style=flat&amp;labelColor=15181e&amp;color=2b6cb0&amp;label=version" alt="Latest version"></a>
   <img src="https://img.shields.io/badge/platform-macOS-2b6cb0?style=flat&amp;labelColor=15181e" alt="Platform: macOS">
   <img src="https://img.shields.io/badge/agent-skill-2b6cb0?style=flat&amp;labelColor=15181e" alt="Agent skill">
   <a href="https://github.com/hertn/mp3-librarian/blob/main/LICENSE"><img src="https://img.shields.io/github/license/hertn/mp3-librarian?style=flat&amp;labelColor=15181e&amp;color=blue" alt="License"></a>
@@ -31,6 +31,8 @@ and the snapshot that brought it all back.
 
 ## Install
 
+Pick one way. With two installs the skill shows up twice.
+
 ### With the skills CLI
 
 ```bash
@@ -39,6 +41,14 @@ npx skills add hertn/mp3-librarian
 
 This works for Claude Code, Codex, Cursor and the other agents the [skills CLI](https://skills.sh)
 supports. Add `-g` to install it for your user instead of one project.
+
+### Claude Code plugin
+
+```bash
+claude plugin install mp3-librarian --marketplace hertn/mp3-librarian
+```
+
+Installed this way, the command is `/mp3-librarian:mp3-librarian`.
 
 ### Claude Code, by hand
 
@@ -53,6 +63,36 @@ The skill loads by itself before any bulk Music.app change, and is also availabl
 
 Point your rules file (`AGENTS.md`, `.cursorrules`, `GEMINI.md` or similar) at `SKILL.md`, and tell
 the agent to follow it before scripting Music.app.
+
+## Updating
+
+What changed in each version is in the [changelog](CHANGELOG.md).
+
+**Skills CLI:** `check` shows whether there is a new version, `update` installs it. Add `-g` to
+`update` if you installed with `-g`.
+
+```bash
+npx skills check
+npx skills update mp3-librarian
+```
+
+**Claude Code plugin:** turn on auto-update once, in `/plugin` > **Marketplaces** >
+**mp3-librarian**. Or update by hand with both commands, in this order, then restart Claude Code:
+
+```bash
+claude plugin marketplace update mp3-librarian
+claude plugin update mp3-librarian@mp3-librarian
+```
+
+`claude plugin list` shows the version you have.
+
+**By hand:**
+
+```bash
+git -C ~/.claude/skills/mp3-librarian pull
+```
+
+With the skills CLI or by hand, your version is the top entry of `CHANGELOG.md` in the skill's folder.
 
 ## Use it
 
@@ -159,6 +199,8 @@ MP3/
 ```text
 mp3-librarian/
 ├── SKILL.md                    # The skill: safety rules, facts, restore recipe, organising workflow
+├── CHANGELOG.md                # What changed in each version
+├── .claude-plugin/             # Plugin files for Claude Code, with the version number
 └── scripts/
     ├── snapshot.js             # Full library snapshot: tracks, tags, locations, playlists, folders
     ├── check_saved.sh          # When Music last saved its library
