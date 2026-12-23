@@ -25,7 +25,7 @@ Most of them were learned the hard way. Follow the **safety rules** first; the r
    (`app.add(Path(f))` returns the new track; read its `persistentID()`), then put the new ID into its playlists.
    Restart Music after any large job, and check rule 2.
 5. **Run one job at a time, and bound every wait.** Long JXA calls can block for minutes. Give each call a timeout,
-   and never start a second job while one is running.
+   and never start a second job while one is running. When the job ends, stop every background watcher and loop you started.
 
 ## Facts that are not obvious
 
@@ -47,8 +47,12 @@ Most of them were learned the hard way. Follow the **safety rules** first; the r
 - **Order:** Music always sorts playlists A–Z (folders first). There is no manual order; use folders or name prefixes.
 - **Misleading delete errors:** deleting a playlist can return **-1708 "Message not understood"** even though it worked.
   List the playlists again before retrying.
-- **Speed:** `library.tracks.whose({persistentID: x})[0]` is fine per track. For thousands of tag edits, look up
-  `database ID`s once and address `track id N of library playlist 1` in one AppleScript loop.
+- **Speed:** `library.tracks.whose({persistentID: x})[0]` is fine per track. For thousands of tag edits, read
+  `{persistent ID, id}` of every track once and address `track id N of library playlist 1` in one AppleScript loop. `N` is
+  the track's `id`, not its `database ID` (that fails with "Can't get track id"). Check the persistent ID before writing.
+- **Tag edits are slow either way:** Music also writes each change into the file. On a slow external drive that took about
+  0.4 to 1.9 seconds per song with either lookup. Estimate the time and tell the user before a big job (about 25 minutes
+  per 1,000 songs on that drive), and leave optional repairs out unless the user asks for them.
 - **Store purchases** (`.m4a` under `~/Music/Music/Media`): leave them alone. Converting or moving them causes re-downloads
   and duplicates.
 - **Smart playlists** cannot be created or edited by script (no rule access). They can be moved into folders, and they

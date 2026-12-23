@@ -2,7 +2,7 @@
 // Fixes an album that Music shows as two tiles (or as a blank tile) although every tag matches: its internal grouping is
 // stale. Renaming ALL songs of the album, then setting them all back, makes Music regroup it. Renaming and restoring
 // one song at a time does nothing. With an album name, only that album; without, every album with 2+ songs.
-// Tracks are found by database ID (byId), never by list position.
+// Tracks are found by their id (byId), never by list position.
 function run(argv) {
   var app = Application("Music"); app.includeStandardAdditions = false;
   var only = argv[1] ? argv[1].toLowerCase() : null;

@@ -1,6 +1,6 @@
 {
   "name": "mp3-librarian",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "description": "Tidy your entire MP3 library: correct metadata, real album art, organized folders. For Music.app on macOS.",
   "author": { "name": "hertn" },
   "homepage": "https://hertn.github.io/mp3-librarian/",

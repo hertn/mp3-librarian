@@ -3,6 +3,14 @@
 The version number lives in `.claude-plugin/plugin.json`. Raise it with every release; without that,
 plugin users don't get the update.
 
+## 1.3.1 (2026-12-23)
+
+- Fixed: the speed advice named the wrong ID for fast tag edits. `track id N` needs the track's `id`,
+  not its `database ID`.
+- Big tag jobs: the agent now estimates the time and tells you before it starts, and leaves optional
+  repairs out unless you ask.
+- Background watchers and loops are stopped when a job ends.
+
 ## 1.3.0 (2026-12-23)
 
 - Versions and updates: MP3 Librarian can now be installed as a Claude Code plugin, and the README
