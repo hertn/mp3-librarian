@@ -69,7 +69,7 @@ the agent to follow it before scripting Music.app.
 What changed in each version is in the [changelog](CHANGELOG.md).
 
 **Skills CLI:** `check` shows whether there is a new version, `update` installs it. Add `-g` to
-`update` if you installed with `-g`.
+both if you installed with `-g`.
 
 ```bash
 npx skills check
